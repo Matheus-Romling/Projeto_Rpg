@@ -5,5 +5,5 @@ Repositório para o projeto do jogo RPG.
 * Matheus-Romling - Matheus Romling
 * servor234 - Renato Teixeira
 * lucasmarcalvilela-crypto - Lucas Marçal (não confirmado)
-* xxx - Gael (não confirmado)
+* GaelSoares-dev - Gael Soares (não confirmado)
 
