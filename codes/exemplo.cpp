@@ -63,7 +63,7 @@ class Personagem {
 			this->agi = agi;
 			this->luck = luck;
 
-			prio = 1 + log2(agi)/2 + log2(vit)/8 + log2(dex)/8 + log2(luck)/4 + log2(str)/16 + log2(inte)/16;
+			prio = 1 + agi/50 + vit/300 + dex/600 + luck/200 + inte/600 + str/600;
 			if(prio > 10) prio = 10;
 		}
 		
