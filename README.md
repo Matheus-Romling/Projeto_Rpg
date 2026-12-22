@@ -9,8 +9,8 @@ Repositório para o projeto do jogo RPG.
 
 ## Links uteis:
 
-Kanban: [https://miro.com/app/board/uXjVECDl7TA=/](Kanban)
+Kanban: https://miro.com/app/board/uXjVECDl7TA=/
 
-Design: [https://miro.com/app/board/uXjVHwi-ATA=/](Design)
+Design: https://miro.com/app/board/uXjVHwi-ATA=/
 
-Discord: [https://discord.gg/FSjzxggC56](Discord)
+Discord: https://discord.gg/FSjzxggC56
