@@ -41,8 +41,8 @@ class Personagem {
 
 		// Setters:
 
-		SetNome(string nome){ this->nome = nome; }
-		SetMaxHp(int MaxHp){ this->MaxHp = MaxHp; }
+		void SetNome(string nome){ this->nome = nome; }
+		void SetMaxHp(int MaxHp){ this->MaxHp = MaxHp; }
 				
 	public:
 		
